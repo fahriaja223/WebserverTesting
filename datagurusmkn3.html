@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Guru SMKN 3 Kota Bengkulu</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #f4f7fb;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #0d47a1;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 30px auto;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 30px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 10px 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #1565c0;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    .search-box {
+      text-align: right;
+      margin-bottom: 15px;
+    }
+
+    .search-box input {
+      padding: 8px;
+      width: 250px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #777;
+      font-size: 14px;
+    }
+  </style>
+</head>
+    <img src="images/tetris.jpg" alt="Logo sekolah" width="1310" height="200">
+<body>
+  <div class="container">
+    <h1>Data Guru SMK Negeri 3 Kota Bengkulu (Update 2025)</h1>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Cari guru berdasarkan nama..." onkeyup="filterTable()">
+    </div>
+
+    <table id="guruTable">
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama Guru</th>
+          <th>Jabatan</th>
+          <th>Mata Pelajaran</th>
+          <th>Pendidikan Terakhir</th>
+          <th>NIP</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Mirsalin S.e, M.Pd</td><td>Kepala Sekolah</td><td>-</td><td>S2 Pendidikan</td><td>1967****003</td></tr>
+        <tr><td>2</td><td>Dra. Hj. Armiyati</td><td>Wakil Kepala Sekolah Bid. Kurikulum</td><td>Tata Boga</td><td>S1 Pendidikan Tata Boga</td><td>1963****011</td></tr>
+        <tr><td>3</td><td>Dra. Rini Melfira</td><td>Guru</td><td>tata boga</td><td>S1 Pendidikan Boga</td><td>1965****004</td></tr>
+        <tr><td>4</td><td>Efrilia, S.Pd</td><td>Guru</td><td>Matematika</td><td>S1 Pendidikan</td><td>1962****001</td></tr>
+        <tr><td>5</td><td>Zulfa Aida, S.Pd</td><td>Guru</td><td>Tata boga</td><td>S1 Pendidikan Tata Boga</td><td>1969****003</td></tr>
+        <tr><td>6</td><td>Hermiyati, S.Pd</td><td>Guru</td><td>Bahasa indonesia</td><td>S1 Pendidikan</td><td>1960****001</td></tr>
+        <tr><td>7</td><td>Dra. Nursehah</td><td>Guru</td><td>Bahasa Indonesia</td><td>S1 Pendidikan</td><td>1963****004</td></tr>
+        <tr><td>8</td><td>Rudi Hartono, S.Kom</td><td>Guru</td><td>TKJ</td><td>S1 Teknik Informatika</td><td>1979****007</td></tr>
+        <tr><td>9</td><td>Fitria Yuliana, S.Kom</td><td>Guru</td><td>TKj</td><td>S1 Teknik Komputer</td><td>1984****002</td></tr>
+        <tr><td>10</td><td>Indra Saputra, S.Kom</td><td>Guru</td><td>TKJ</td><td>S1 Teknik Informatika</td><td>1989****015</td></tr>
+        <tr><td>11</td><td>Sri Wahyuni, S.Pd</td><td>Guru</td><td>Bahasa Indonesia</td><td>S1 Pendidikan Bahasa</td><td>1982****009</td></tr>
+        <tr><td>12</td><td>Rahmat Hidayat, S.Pd</td><td>Guru</td><td>Matematika</td><td>S1 Pendidikan Matematika</td><td>1985****014</td></tr>
+        <tr><td>13</td><td>Desi Amelia, S.Pd</td><td>Guru</td><td>Bahasa Inggris</td><td>S1 Pendidikan Bahasa Inggris</td><td>1987****010</td></tr>
+        <tr><td>14</td><td>Muhammad Arif, S.Pd</td><td>Guru</td><td>Produktif TKJ</td><td>S1 Teknik Komputer</td><td>1990****009</td></tr>
+        <tr><td>15</td><td>Yuni Astuti, S.E</td><td>Guru</td><td>IPAS</td><td>S1 Ekonomi</td><td>1983****006</td></tr>
+        <tr><td>16</td><td>Fauzan Ali, S.Pd</td><td>Guru</td><td>Olahraga</td><td>S1 Penjaskes</td><td>1988****013</td></tr>
+        <tr><td>17</td><td>Lina Marlina, S.Pd</td><td>Guru</td><td>Tata boga</td><td>S1 Pendidikan Ekonomi</td><td>1985****005</td></tr>
+        <tr><td>18</td><td>Siska Nuraini, S.Kom</td><td>Guru</td><td>Tkj</td><td>S1 Teknik Informatika</td><td>1991****012</td></tr>
+        <tr><td>19</td><td>Bayu Pratama, S.Pd</td><td>Guru</td><td>PPKN</td><td>S1 Pendidikan Kewarganegaraan</td><td>1984****011</td></tr>
+        <tr><td>20</td><td>Rina Marlina, S.Pd</td><td>Guru</td><td>Bahasa Inggris</td><td>S1 Pendidikan Bahasa Inggris</td><td>1988****002</td></tr>
+      </tbody>
+    </table>
+
+    <footer>
+      * <footer>
+    <p>
+      &copy; 2025 | Website ini dibuat oleh <b>Muhammad Fahri Al Hasbi</b>  
+      | Jurusan TKJ SMKN 3 Kota Bengkulu
+    </p>
+      <br>
+    </footer>
+  </div>
+
+  <script>
+    function filterTable() {
+      const input = document.getElementById('searchInput');
+      const filter = input.value.toUpperCase();
+      const table = document.getElementById('guruTable');
+      const trs = table.getElementsByTagName('tr');
+
+      for (let i = 1; i < trs.length; i++) {
+        const tds = trs[i].getElementsByTagName('td');
+        if (tds[1]) {
+          const nama = tds[1].textContent || tds[1].innerText;
+          if (nama.toUpperCase().indexOf(filter) > -1) {
+            trs[i].style.display = '';
+          } else {
+            trs[i].style.display = 'none';
+          }
+        }
+      }
+    }
+  </script>
+</body>
+</html>
